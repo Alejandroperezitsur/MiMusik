@@ -36,10 +36,10 @@
 - [x] Confirm the selected GitHub repository remains empty and has no Pages deployment source.
 - [x] Provide the exact user-controlled steps to populate the repository and trigger the prepared Pages workflow.
 
-## APV Labs Attribution
+## Repository Attribution
 
 - [x] Inspect metadata files and identify the appropriate non-UI attribution fields.
-- [x] Add only APV Labs code metadata and attribution documentation.
+- [x] Add the developer credit to repository metadata and attribution documentation.
 - [x] Validate the repository-ready project and save a handoff checkpoint.
 
 ## Connected GitHub Export
