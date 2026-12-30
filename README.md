@@ -75,6 +75,12 @@ These are build artifact sizes, not network or rendering timings. The determinis
 
 Run `pnpm analyze` to regenerate `docs/bundle-analysis.html`, or run `node scripts/benchmark-library.mjs` to repeat the collection benchmark.
 
+## Decisions and QA
+
+- Architecture decision record: [`docs/adr/0001-offline-backups-sha256.md`](docs/adr/0001-offline-backups-sha256.md).
+- Use cases and limits: [`docs/USE_CASES.md`](docs/USE_CASES.md).
+- Playwright + axe audit (WCAG 2.1 A/AA, desktop/mobile): [`docs/qa-report.md`](docs/qa-report.md).
+
 ## Testing
 
 ```bash
@@ -85,7 +91,7 @@ pnpm analyze
 node scripts/benchmark-library.mjs
 ```
 
-The final automated suite contains **7 passing files and 16 passing behavior tests**. It covers Blob persistence through database reopen, queue and playlist persistence, import filtering and duplicate skips, versioned backup creation, merge and replace recovery, corrupt backup rejection, health inspection, explicit maintenance actions, statistics derivation, waveform fallback behavior, and deterministic collection shapes at 0, 10, 1,000, 5,000, and 10,000 records.
+The final automated suite contains **9 passing files and 20 passing behavior tests**. It covers Blob persistence through database reopen, queue and playlist persistence, import filtering and duplicate skips, versioned backup creation, merge and replace recovery, corrupt backup rejection, health inspection, explicit maintenance actions, statistics derivation, waveform fallback behavior, and deterministic collection shapes at 0, 10, 1,000, 5,000, and 10,000 records.
 
 ## Accessibility
 
