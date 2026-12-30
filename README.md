@@ -10,6 +10,12 @@ The listening workspace includes a persistent queue with reordering, contextual 
 
 Phase 3 adds a versioned `.mimusik` backup and restore system, Library Care storage reporting, non-destructive health checks, explicit maintenance actions, focused loading boundaries, and a bundle-analysis command.
 
+## Releases
+
+- Permanent GitHub Releases and ZIP/SHA-256 assets: <https://github.com/Alejandroperezitsur/MiMusik/releases>
+- `main` continues to deploy on GitHub Pages; an annotated `vX.Y.Z` tag verifies `package.json`, redeploys Pages and creates the GitHub Release.
+- Release procedure: [`docs/release-process.md`](docs/release-process.md). History: [`CHANGELOG.md`](CHANGELOG.md).
+
 ## Architecture
 
 | Layer | Technology | Responsibility |
