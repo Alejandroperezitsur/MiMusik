@@ -70,6 +70,12 @@ jobs:
           cache: pnpm
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
+      - name: Build static site for repository path
+        run: pnpm build
+        env:
+          VITE_BASE_PATH: /${{ github.event.repository.name }}/
+          GITHUB_PAGES_BUILD: "true"
+          VITE_APP_VERSION: ${{ startsWith(github.ref, 'refs/tags/v') && github.ref_name || format('main-{0}', github.sha) }}
       - if: github.ref == 'refs/heads/main'
         name: Deploy to GitHub Pages
         id: deployment
